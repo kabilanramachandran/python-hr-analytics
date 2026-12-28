@@ -1,5 +1,7 @@
 # HR Analytics — Attrition & Workforce Insights
 
+> The executive summary, before the detail.
+
 ![HR Analytics — Attrition & Workforce Insights dashboard](outputs/dashboard.png)
 
 > Attrition analysis on 500 employee records: where people leave, and which signals deserve management attention.
